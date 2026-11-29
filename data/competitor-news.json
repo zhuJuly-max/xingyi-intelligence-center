@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T00:16:45.352089+00:00",
+  "generated_at": "2026-11-29T00:09:06.067787+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 0,
+  "new_items_count": 1,
   "items": [
     {
       "company": "Vencomatic Group",
@@ -1200,6 +1200,16 @@
       "publisher": "Farmers Weekly",
       "published_at": "2017-10-25T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSG1XM29JSFp3SnFXQXU4Mm5OQUFUVjNYWXhKODV2VjBhTmR0SlJuQkx1OS1HWDQ2R0ZZZmc2RjJWTmZkWURtREU1SThFR0ROMUhoLVQ5V3duWl9oenM0UHhqQUZkZUZxbms2a3hrWGRrS0lpaGxWZUs0LVV0bTAyNTl6MUJrVzhqZGdodTdyUTZ0UTVLMk1Z?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "FACCO poultry",
+      "region": "INTL",
+      "title": "6 common cage-free egg production mistakes | WATTAgNet - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2017-10-11T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV2QyQ1NJbk1QVGE0VWtsNWR3WFQ1VDNFYnFoU0l5aWZXRzhzUmE3SGJzYUhPLWg0QUg5M1FlRjBzZ3NiNlFCdUJDb1pqMExPSFRUMlRmM1lsUlBfSkZjdXRidGtQT2VJMko3OXJkN1pRMHllX0pVSExQaDg0T21UME1rTkZQR05VZ2xIQXpoOHJ2aGVBZFJQQVFobkZ1ZnZjZHZNeERRSFBPamFoaS1XdHQ5T3Q?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
