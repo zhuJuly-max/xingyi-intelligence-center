@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T00:09:06.067787+00:00",
+  "generated_at": "2026-11-30T00:13:39.516853+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 1,
+  "new_items_count": 2,
   "items": [
     {
       "company": "Vencomatic Group",
@@ -904,6 +904,16 @@
       "verification": "待核实"
     },
     {
+      "company": "Petersime",
+      "region": "INTL",
+      "title": "Emirates National Poultry Farms partners with Petersime on broiler hatchery expansion - The Poultry Site",
+      "publisher": "The Poultry Site",
+      "published_at": "2020-02-04T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZENPb3hGX2hEV0JXeXB0U0s0Yko5WFFySnh1dDkzaXRMYThjenV5OGVFTHU5OElrclFoSHl4WEFiRnIxWG9EUGtWdXVNcmpkNU5mQXZVRDNacWNneno0QWpaOERnWjdFMjIxWnNEaVRkUnA4aUhxbXBQR0N6aFZzWHphNmtMbmdwdzBOMEgyb19pSUtzcWJ4T1hseFV1TS1udlg5WHlaVzlYMVVaTzMtaWo2RjNJWXhOSUtQa19aQm12Z0xwdk5yNA?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
       "company": "Vencomatic Group",
       "region": "INTL",
       "title": "Vencomatic Group strengthens position with acquisition of Van Gent Laying nests - The Poultry Site",
@@ -1390,6 +1400,16 @@
       "publisher": "YouTube",
       "published_at": "2015-06-29T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKYlYzajZNNEFzUkd2VExQNktrdWQwM3JMQ01LTDA5VHpWenk1WVR1V2thOHRvdUlZSmVjdURTczFzbXVqSk1OeVBR?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Vencomatic Group",
+      "region": "INTL",
+      "title": "Managing Aviary Birds Is Easier Than You Think - The Poultry Site",
+      "publisher": "The Poultry Site",
+      "published_at": "2015-04-23T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVFQ0c29aWjJFZXhRNzU4TUxsQnVkSTRFenRldzJPRGdQUDlCRFJYREtzX2VYTFFwaUlyTVhqd0R2MVBPYVdlU1pOUGwyX1RaTXFRQUx1aWdBRmhCS0FqTjFiSzFJMXFZY3UxMlYyM0dLUlFTQkx5THZNNWg3dWZxTnNRLUVyRWpycGNNZFZXZGg2NnU3?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
