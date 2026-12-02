@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T00:17:10.310271+00:00",
+  "generated_at": "2026-12-02T01:05:00.250152+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 0,
+  "new_items_count": 1,
   "items": [
     {
       "company": "Vencomatic Group",
@@ -1190,6 +1190,16 @@
       "publisher": "WATTPoultry.com",
       "published_at": "2018-01-04T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQl95M3VXbGVMTVF2X0MzMHlXSldCYldGeHZMaFBIQXNwYS1MdjRlcmc2dFlGQUt5UUs5LUdkMmx5MEdVNXBtNjNlTTd0V3gzMnBzZTBKMk9OTmpnbVo4SXBLWFBldkU3NGhTR0o1LTRCNmJxWmdPaXNhRi0yZUVRZkVWOHRGSXNheFpIQWZROS1uUkUyanJLVHVBOXFxcl9sZTZuTnBYVQ?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Jamesway",
+      "region": "INTL",
+      "title": "Dr. Keith Bramwell joins Jamesway as Senior Technical Advisor - The Poultry Site",
+      "publisher": "The Poultry Site",
+      "published_at": "2017-11-03T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGtnUDYxb1NfTmVTbXBJMkFsaXJMcTIydHdiT0NDR0UtZlVaRjd6cWJlcjZvd3lZSjVKZVgwTVJHSTNkMGtwZFdaZGxvMG5LNHAweXRXMDNFeHVPaVBLS2pyS29BS3oxMnBiUGhrS0VHWGpVV3NySjg0TkV5UjYybm1MLUhseWpjZDBVdmlSeURBRFV0UHZwMXlWRExmdWctVmJ5R19qVQ?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
