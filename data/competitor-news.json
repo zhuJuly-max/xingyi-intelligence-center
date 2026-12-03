@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T01:05:00.250152+00:00",
+  "generated_at": "2026-12-03T01:23:02.315224+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 1,
+  "new_items_count": 2,
   "items": [
     {
       "company": "Vencomatic Group",
@@ -1344,6 +1344,16 @@
       "verification": "待核实"
     },
     {
+      "company": "Petersime",
+      "region": "INTL",
+      "title": "Petersime’s Asian Agent Meeting in Malaysia - The Poultry Site",
+      "publisher": "The Poultry Site",
+      "published_at": "2016-05-10T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa21VRzRQZXU1MUs1S0RrTDkwc2t0dFotQjFqaUVhSzV6YlJTQlI4eHN0NU4xTmxVWUJYa1BuSUVBb2MxY0hOR25hbzl3bjRieURPRVpkQy1VYmRlYUk0TjlBcGZyR2JwbldsZ1N4Q3p5azhLNGV0QjBjd1RsWnVZN1F1ejlaZW1zNEFBY0hPVQ?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
       "company": "Jamesway",
       "region": "INTL",
       "title": "Cedrob to build hatchery in Kossobudy, Poland - WATTPoultry.com",
@@ -1530,6 +1540,16 @@
       "publisher": "The Poultry Site",
       "published_at": "2013-02-05T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWtrcVVKWm55MzEyWVFkb29WbXdRYlVyM0FxcVlOMng2YnJ5NXpqNC0yalVDWDJQQndWek03cjFkSnEwZDdOMXVKRzV1MUJyb0lyenl0ckV3RG1oRzBFZ2pRQXE5YVA3dHpHZG1XdFJrbE1MUG1PcjJQSUJhS3haRjI5WFdseElSQ28xbXFkLXNRcDVSVkhZempydw?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Jamesway",
+      "region": "INTL",
+      "title": "Jamesway introduces Pilot Egg - www.foodagribusiness.world",
+      "publisher": "www.foodagribusiness.world",
+      "published_at": "2012-11-15T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01anVQcGNfRWFSck55WmRyalp5NjNoZTRXSjBUNUg0ZG9LQnZ1VTJPYjRsSzhqLW4yNW1Ua1FIWkNzREhvMXdwT2FPaFlQbUZCUFVRZ0FQNDFHM0kwN3ZQNUJ3OWhCU3pyYURGMDlqb2FranBzQ1k5QVRBcWQ?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
