@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:23:02.315224+00:00",
+  "generated_at": "2026-12-04T11:37:14.799634+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
   "new_items_count": 2,
@@ -1444,6 +1444,16 @@
       "verification": "待核实"
     },
     {
+      "company": "Big Dutchman",
+      "region": "INTL",
+      "title": "Big Dutchman acquires controlling interest in Proline Group - www.foodagribusiness.world",
+      "publisher": "www.foodagribusiness.world",
+      "published_at": "2015-01-22T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVDNCT3F2aHAteDgzX1VNZVJXZkFLMjBiUUtkNnR2ZV8yZG4xaWlybTh1elRybmZDMWhxMEIyUHMxM0pTRHpITjM0QjZkcnRqOHJBd0hGTlZRUnJCSnJheGV1cjN2UVpMRnJ6d2kyVWQxLThvaW1kcWM2ZGQwX2diX0JpbVNIbXlMemFVUjBSNTBmU3FrZmlma0JVQVNNbWotYUJSZA?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
       "company": "Pas Reform",
       "region": "INTL",
       "title": "Saudi giant Al-Watania selects Pas Reform for new hatchery - www.foodagribusiness.world",
@@ -1520,6 +1530,16 @@
       "publisher": "WATTPoultry.com",
       "published_at": "2014-01-07T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWmJoSVNkR0pUdkYxajJwR0dqemwzcHZxdzdONHNpcjNjOWU1c01KaHVNd3JLZTdCUmJVZFN6cFVGQU9tcXJwX2lLcDRHZTVLcDVzTTc5QkhjZnZUdjZxQWttNGs5TWt6U1phc2dUQmktcWNHYnNpTnF1dk1zQXFuTF9wdFoxV0pESEZjT0hiaGdvM1YxUXQzN21wRDB6TjJ4VEdhakJPRTd5R1BoZ05YX0l5MWYyRzd5Z3M2TkFmVWVDd0NBNmo3eWdXcw?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Vencomatic Group",
+      "region": "INTL",
+      "title": "Vencomatic Group: When 3 become 1 - www.foodagribusiness.world",
+      "publisher": "www.foodagribusiness.world",
+      "published_at": "2013-11-01T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVklNYkhqZzB3SnRHd3djUk44S2VfRW44aXJ2ZzUtalBkZkdoS09WUVBjUnNQUGJWUjhzeTFLTElwYjlQeEMyTW9VaUcyUFRFM0l4M3dWXzlxNGprRmQxWXBIOGNxcEtCNnc0QnNoeGtyTzVIZXU1bkJnX3IyaWZaWg?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
