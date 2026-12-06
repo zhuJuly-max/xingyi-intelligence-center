@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T04:36:06.897213+00:00",
+  "generated_at": "2026-12-06T04:08:32.865069+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 0,
+  "new_items_count": 1,
   "items": [
     {
       "company": "Vencomatic Group",
@@ -540,6 +540,16 @@
       "publisher": "WATTPoultry.com",
       "published_at": "2023-01-10T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0tWdVRETjUyOTRDQ01lTnFFc3JGbVNrbTBSNlQteDdHV1NsaWpQaG5ySGtiUGd4cENNZlAtM3p6S3FFeFpmX2JuWFhVLTNsblRscFQ1aW5RQlBQWFVOSzVRc29ZX1k0SHBiRUVQdHZnb2ZMRDRmSXhrN1J4SjhERFJsa3hyeWlFQkc2QWlHUnRmSWE2d2tVOWtzVWJSTGVGSjFnZzhfMEFhX0tP?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "HatchTech",
+      "region": "INTL",
+      "title": "HatchTech to supply new large scale hatchery - Poultry News",
+      "publisher": "Poultry News",
+      "published_at": "2022-10-24T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLU5RT2xQRWdiOFN0QjdlaEQ5b2c0ZXJydW4wNTliMnJJdUVKTzJCMnZydldWcXFPWmZGSXFlWWg4TGVJNFY4dzVKSXQyeFNPb2YyQWMydFYxSzhzZ1BSekM5dzlYTEprM1FCc28wMXFnc0ZyUS1iMjREQmtuNGlNbElwVlVrLUN4YWJ5Skh3N1dvSzEz?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
