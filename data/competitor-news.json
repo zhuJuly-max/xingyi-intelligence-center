@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T04:25:08.879013+00:00",
+  "generated_at": "2026-12-08T08:25:09.479779+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 2,
+  "new_items_count": 3,
   "items": [
     {
       "company": "Vencomatic Group",
@@ -274,6 +274,26 @@
       "verification": "待核实"
     },
     {
+      "company": "Jamesway",
+      "region": "INTL",
+      "title": "Jamesway, USPOULTRY continue longstanding support to Children’s Healthcare of Atlanta with donation at 2026 IPPE - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2026-01-28T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbU92ZlpoRnp6N1V2SS1BNmhRU2pBNWEzOGtfSFlOeXJpVE5HOHhNeGhvWnVxVmsyOGFmbWJqaHRoaTR3ZHJSMnJXSFZLWG9Mal92cVp3VFREMUVheExCQU5LMEhOZmxabHJaM1l0czFnZGUtLVkyeTlDc09icVZmZExfUy1WRnc3TDFfeHR0WEMtSGpUZWpHZ1JJSUtXYTA3ak9jTkh4ZTNMOVBieDdMUzFxaWJFMWpXMkdVdmhwc185amJuRUw5elJqQzdSWFZ5bDlUandfMmp0X25WYzdpU3kxVFUwWjdYS0tVTXVIbjNVSjZR?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Chore-Time poultry",
+      "region": "INTL",
+      "title": "WVU P2 Webinar – Optimizing Energy Usage in Poultry Houses - YouTube",
+      "publisher": "YouTube",
+      "published_at": "2025-11-17T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCZW8yc2FWeS1FOFhlTG13ZDFSQUhnMGJ6VGRBc3B5Y2xIVGV1ZFphcWRlb1NDMTFBcGFRME1MdUx4ZnlzUXZwaXpUYm51cXEtb01WTWtVLU9COWIx?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
       "company": "Pas Reform",
       "region": "INTL",
       "title": "Philippine hatchery sets new standard for poultry innovation - aviNews",
@@ -540,6 +560,16 @@
       "publisher": "WATTPoultry.com",
       "published_at": "2023-01-10T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0tWdVRETjUyOTRDQ01lTnFFc3JGbVNrbTBSNlQteDdHV1NsaWpQaG5ySGtiUGd4cENNZlAtM3p6S3FFeFpmX2JuWFhVLTNsblRscFQ1aW5RQlBQWFVOSzVRc29ZX1k0SHBiRUVQdHZnb2ZMRDRmSXhrN1J4SjhERFJsa3hyeWlFQkc2QWlHUnRmSWE2d2tVOWtzVWJSTGVGSjFnZzhfMEFhX0tP?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "FACCO poultry",
+      "region": "INTL",
+      "title": "Automated Poultry Farm Market Research Report by Type, Equipment, Region - Global Forecast to 2027 - Cumulative Impact of COVID-19 - Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "published_at": "2023-01-06T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUEFjcVNCMkpYRHoxYWh6TC1Gcm5fR2VlVGlyM2tVNDZRR1RhWng4Ry1oNTg4b3I3WkZ3X0dBQWNrSW5JWi1QSWVHVTZ3ZUtLeU42VlY3U3hCR2ZyWWZQNDg1YVlNbmZ1c0lQcU1abmdOQS1CeUZ3VG1fYTltQXJTUXdhT2pOOUQwNkpjWQ?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
