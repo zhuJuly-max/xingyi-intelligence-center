@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T08:25:09.479779+00:00",
+  "generated_at": "2026-12-09T07:48:24.400078+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 3,
+  "new_items_count": 5,
   "items": [
     {
       "company": "Vencomatic Group",
@@ -121,6 +121,16 @@
       "url": "https://www.vencomaticgroup.com/blog/improving-egg-handling-efficiency-at-orallar-kand%C4%B1ra-hatchery",
       "source_type": "企业官网客户案例",
       "verification": "Vencomatic Group于2026-11-09发布客户案例：土耳其Orallar Kandıra Hatchery周入孵能力约212万枚，已安装四套蛋品处理系统；供应商称设备已交付并提供售后支持。项目金额、单机产能及招标过程未披露。"
+    },
+    {
+      "company": "Big Dutchman",
+      "region": "INTL",
+      "title": "Another Minnesota turkey flock hit by avian flu - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2026-09-17T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRm1wV1NEdTBCMDFMMU9tY0JsMWplbVhWR0ZSdEQxTU1ZdFdDdk1ReFJuY0FoQUpUNS1IbVVLb2dpUmZBNGxmNHhKWGxRQmpzUUNZeDF4cTVRdFRiQWd3X21JWnVwSWdIcjNwM2I4SHh1d3llX2NpWktzdFNUSEhKSGhBLXh1eGFsMVZkRVVkZUwyRUw3bzF2R2V6N21pNjAwMGg2MUpBSU80anQ4WXhuSVNVaW50bVZnZkNRc1UtdDJUdkpHQlJxY2lMb0p2WjRwQmc?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
     },
     {
       "company": "Big Dutchman",
@@ -730,6 +740,16 @@
       "publisher": "The Poultry Site",
       "published_at": "2021-07-09T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMktBNUFSLWRXd0txUUxKQWkzVGhyc1RJODY4YzNhYVd2UVdtUmJGTXJ5Sm5DaVZXTlJBSzJ4ckxfOVhKeUpaX1M3dERTcElSdkFOTlJHTDFpWWtqa2ZzdUFOVWtXOXZtdzl2YmF0Yl95WTA4UHRzTTlRUjN0MlBxa29kc1RmdEx5TkQtbDlIRHFoOHg0T3VLaml0S0RvR3BkdjNKdnFsRjN6Ym1FYURLWHpueEhBRmt2aURZSQ?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Petersime",
+      "region": "INTL",
+      "title": "Galina-Perrot reinforces market position with major hatchery upgrade - The Poultry Site",
+      "publisher": "The Poultry Site",
+      "published_at": "2021-07-05T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHhobV9GdzMzMUNFUHJmdGxLZEk0SzdRY0x4SEg4Q0p6a0lKc1Z6R2NZbjNiMGV2ZnpGLS1WMmR0LV9xWW0zbkFFNkJtNE9QdGxfU0VYelBnbldiYV95N1NUQzB1VWN3bThzS1NfNmo3NHoxdXdQOEZ4ZmI5c2c4MndaRUNtNWpzZkVxbGtkY0F1MEZyN21VWGl1RnljVW9ma09oMHZwenZwd0dBNHR6U3J3?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
@@ -1644,6 +1664,16 @@
       "verification": "待核实"
     },
     {
+      "company": "Jamesway",
+      "region": "INTL",
+      "title": "Jamesway's SST egg transport system now for turkeys - www.foodagribusiness.world",
+      "publisher": "www.foodagribusiness.world",
+      "published_at": "2011-04-05T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjVmcmdpUTJlTmxUbHpUS3RVTHcxOXMtdUNVbEVWWEFfZXdzd2ZKenRJMFNpWUg2SzR6VllUOWRoeWtfT21kTjZ4Ry1jRUVHRVVVMmc5ZFNJMzh2dURSc0FJeTdRVjlXTlFRSHhoRG9jOEJRcXQ2VEtvbmQwdnNyb2dnbTdZRmNtbG9LSGExZHdYamRXLU1xOA?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
       "company": "Pas Reform",
       "region": "INTL",
       "title": "Pas Reform announces customer agreements - WATTPoultry.com",
@@ -1680,6 +1710,26 @@
       "publisher": "The Poultry Site",
       "published_at": "2009-05-21T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2Y1SG5iMTBZUTB6N0ZDdExaM00zMUdXWExuZmNmVjJpdEhFbE1McWVHMVVlVnpwdHUwc3B6SjBKOUw2cWNWWkdOQVB0dDdVWnRDSGRnaFJ3c21aN1NXOXdVWXRsc0lYS1RldVF5eGtDRlNFbnBEdWhvWVBVRVFYMm94aWVraF9DV2t6Z3V0b25UYUhadmxB?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Vencomatic Group",
+      "region": "INTL",
+      "title": "Vencomatic Appoints New Market Development Manager For Germany And Scandinavia - The Poultry Site",
+      "publisher": "The Poultry Site",
+      "published_at": "2007-07-20T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYVM1ZWltMFAwc0taUkI1VC1hUnBwVEpIUzlWXzJlVjNUZWthRTRCTlZzNk5vcXgwUmYwV0M3YVYwUWRVQnMzNWExVVFneHNVNnVPV2NxdGE1RjdFaWk3N01OU2dTRW1HUGpSaVJYc3B0eTBkYlcxYnAtZXVaYlZyaC1vMmw2Zl9oSEdjVzZkQUt6X3ZoNWcwOEk3MjhlQUR2UnhHYUhzQ2tUTkhRSTFsZmZnc2JfdXNTZ3pJa2k5VQ?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Vencomatic Group",
+      "region": "INTL",
+      "title": "Valmena Signs Distribution Agreement With Vencomatic - The Poultry Site",
+      "publisher": "The Poultry Site",
+      "published_at": "2006-09-15T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTGFFUzZpS1o4TUFoYVVCYkZFWkV4WXdXX1dZMzE2OWxGU1prVGdGQ294Yi11bElXeThxSURkUnBoaGlfc281MHhsaWxZN2Z0WEw0OTVYeVdiNVVKQlBSZUREb0x4dFRTVUIxWmRETnd0WGZpdDMxenVsbzdBeS1UdkVRZC1DeVpVNzVvRGMxa1piZElkSS1uRGYwdGw?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     }
