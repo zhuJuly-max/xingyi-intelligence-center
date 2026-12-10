@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:48:24.400078+00:00",
+  "generated_at": "2026-12-10T11:25:21.378266+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
   "new_items_count": 5,
@@ -220,6 +220,16 @@
       "publisher": "WATTPoultry.com",
       "published_at": "2026-04-13T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenRJaUhGWFBpVjJMUjB2N0g4NVVtT1gtdGVoRUdtYVFoXzRxdkxTRlZRREM4d0VHMXVhczUxRTR5YnU2Q1ZHQWZrMFZGSTd2S05ZUGo0QldiVjJoOTY2c0lIbUlyb1pmVHplZjR6U0pHeUJoNm5NMVF5eTdhTzJkSDQtRjFhSENmTFZHUVI0MGRHR3o3WU1mRTRRcVVhVWVqeTY2c244VjUwcDUzNVY0WnRUZ1RWQ2hLUHE0cmhZVUFjN2Zsb3JCQ29oSUVWcW8zeUJ4V0U3eGRjU0JfZzFn?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Big Dutchman",
+      "region": "INTL",
+      "title": "US has lost more than 1,000 commercial flocks to avian flu - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2026-04-03T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSHJJelNfSnBnYjdSM1dQQjNyYjJDYnBaM0xZclB5VFFjVmFMYUN5bVdaMHhadVd3LU9xZkgzQmtfVDlhanN4bmZ5NnBMVlpPMmdSdm51VXBaY0JNQV9XUVpvQjhKbmFhOGxmYWI0TmFHOU8wcEpvR01aVlhPdWd3MUdTRXRCdU01bXE0a3FFMDgweXVNbVBveGR0bFlWQkZzc3l0ckRGRzg5N2FQdElobW9XZG9sTVhVMy04ai02RXV0SWRTZlgzRGk5OWFtU3FnRDBJcjdiTGU5MnlQaUhj?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
@@ -560,6 +570,26 @@
       "publisher": "Poultry News",
       "published_at": "2023-01-31T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZnVRSHFZNTRHdG1zeHJBUUJTenI2S25kbXJHempjcUs1Yk9UaU43NFplWGJ0Rl9iMFpadUpwTHdLRktYczFBUTdUYmhKcGxUWXJzLU9ZN3plVWZiS25Zc3BoUkxUdXNvUW9XdjFjUWFlR0hnWTVEM2VjOXYwVUgyWVJrem44V1BsS01oUlVLMzU?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "FACCO poultry",
+      "region": "INTL",
+      "title": "Wynnstay alters layer diets to reduce phosphate excretion - Poultry News",
+      "publisher": "Poultry News",
+      "published_at": "2023-01-27T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUDAzOHdlZUhDTGNoX2VmZk53RV9HUTJnVUdSeC1RQkFaQ21QUUphU2lRZWJha2RocDNGOTlRYTRpNFRCeWVGeUJ3S1BfejdMaEhEVE50Y2dHdTJSaVpLU2xYbmFTVmNMNGMzR01kOEthWWVrMmtqWHFZWnBrWkdoQTJrMHlMQW5NSDZEcWxBQ0RqTVVheTVVZHF6OVJZdw?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Pas Reform",
+      "region": "INTL",
+      "title": "2023 IPPE: Royal Pas Reform is home of hatchery innovation - The Poultry Site",
+      "publisher": "The Poultry Site",
+      "published_at": "2023-01-25T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDhuemxQWVJlc1BDZmJtMTVLRGNjN0Jtbkh6eWhaa2hRXzBRZzdnYkx3b2RGdy1UcUdtc1VYdTBrQ3JScFlJb1Jwb05oaWZzNVZXV2ZzSmEySWhpOXdiM2NJTHd0bTBYdE16ZU95RjJEMGJDOHNUSkhyZTE2MGN6Y01Kb21uMDg1STgxTUpTdW1IbmpUcFpYbWVOTUNadw?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
@@ -1264,6 +1294,16 @@
       "verification": "待核实"
     },
     {
+      "company": "FACCO poultry",
+      "region": "INTL",
+      "title": "Top cage-free layer hen management tips - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2017-11-08T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX09nUUpSZnZORGk4NUR5Rm5kcGg3ZnB6cXhVYWVrYUg3NHpaVGljamI5clQwel9GSjVQUWhYdk5iWmp2WkVvalRtckp0WGE0Q1Faa0w3T1pQUWZJdU5Td1BHTy1zLU5sQzZCS1I1dHlPbUhyM185d1QtejRISWtDSmpFMkVWZHRLQ1B0Ui1LLUF5OFdVMGNwWndoOHhJeFFxSHlrTWZ2cWxhTF9SNnVfUm9kbHdJMnc?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
       "company": "Jamesway",
       "region": "INTL",
       "title": "Dr. Keith Bramwell joins Jamesway as Senior Technical Advisor - The Poultry Site",
@@ -1490,6 +1530,16 @@
       "publisher": "YouTube",
       "published_at": "2015-06-29T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKYlYzajZNNEFzUkd2VExQNktrdWQwM3JMQ01LTDA5VHpWenk1WVR1V2thOHRvdUlZSmVjdURTczFzbXVqSk1OeVBR?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Petersime",
+      "region": "INTL",
+      "title": "Beyza Piliç Switches to Petersime for Expanding Hatchery - The Poultry Site",
+      "publisher": "The Poultry Site",
+      "published_at": "2015-04-24T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONG1TLU5LVHY4SnB1MmVGd1ROdml0S255Q0J2WWFadW00SGtnaWp3MDFCZXhtVkNzMWd4aFdlbVF1b3FwYTlCSkw3UmNrdC1yLWtlNDBLd2tXc3d5Tks4VUpGVlpLcHhhN2hLZ2dGQjhVM3E3SnZUM3pxUWpUYktTZ2NXbFI4TnF4UlFvNDlibEhpZUJBNDMxNGhzcFJjeHU1?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
