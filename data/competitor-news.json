@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T11:25:21.378266+00:00",
+  "generated_at": "2026-12-11T12:11:51.342958+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 5,
+  "new_items_count": 1,
   "items": [
     {
       "company": "Vencomatic Group",
@@ -410,6 +410,16 @@
       "publisher": "aviNews",
       "published_at": "2025-03-25T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZNkRYQXNJU1NWVzlYdFA0OWtCLXRhcGc0ZDk4aHd4YW1LOWhkaGM3cEk0anEwcXhETjhrM0hJNHpYMmJjaldOai1uLVYtcGp0RFFzUFY4UFc0dm1KZkNURHZabW1Td3RHbk5qVmNXUFNVMmUwbU5r?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Big Dutchman",
+      "region": "INTL",
+      "title": "Prospering Hungarian farm selects Big Dutchman equipment for breeder management - The Poultry Site",
+      "publisher": "The Poultry Site",
+      "published_at": "2025-03-20T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2pDUFlZeHBJZENWQmR6WUp1U0RrWWtGZ2lfOEphdlpBYldHb0MwQktjaUlwVVdDbmp3SHNPUXhYcmlqaGxCcFowYV9KZWRvRjl3bVhYYjBvS3BRNEtnRFg3MGxMVXNhMHpTaXBVc0dCRnBXaGdVSmtEeDl5QnhyUFZzdERwdE1DQmIyVGhuRzZXVEVPYVZPSXhacHQ5eFRkd210V3FpMVN1cV9iNjRiOXNkODc0cmFDQ3ZkdVhtUWU?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
