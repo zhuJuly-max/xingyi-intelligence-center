@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T12:11:51.342958+00:00",
+  "generated_at": "2026-12-12T12:24:30.240559+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 1,
+  "new_items_count": 2,
   "items": [
     {
       "company": "Vencomatic Group",
@@ -1054,6 +1054,16 @@
       "verification": "待核实"
     },
     {
+      "company": "Pas Reform",
+      "region": "INTL",
+      "title": "Royal Pas Reform opens Polish headquarters in Kościerzyna - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2019-12-12T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFNzTlhrODRleERLUHJ3UE0ydW1icGFRU0sydzJWRWdRbmF0SDJDSjh6LXBmUFY5aG42SHEybklkQTdKOGJIZTFsd2F2Wi1PVkhlU2pDUmwyS2lXVUI5QzZLdmRjVHRuWjRGcFA1N0Rjdm5vQU5SeU4ySnR2RWloUFhBcjZub0E5QnZweFpDTlBZTldCZFBUQ1hTTHNRODB6SnJWVnQ0d3BnNXRMM1pOdXhhUThfNExJOGpJQ28xYTBJTnhaRWc?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
       "company": "Jamesway",
       "region": "INTL",
       "title": "Aviagen’s newest, largest hatchery to serve US and beyond - WATTPoultry.com",
@@ -1680,6 +1690,16 @@
       "publisher": "WATTPoultry.com",
       "published_at": "2013-07-24T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZVdPTGZwVzJlNG90S3dCRS1CVV9TUENyWGJWNzdLSTVoYjRPUklKM0xBSkhnNkMtQXV1a1YzZ1NYN0UtQlFDWWFKdkZrSFhMTjUzSkV4WEpZV0RuLVphSUNWbERuako4M0lrZWtMR3VSVHpEODRfaE9Qd19BUXZuMVlEUlp6SDYxT2dkVlBsRUdTUE5NRXQ3UzlvSE5vLWZSYzZTQmpVWmZkeEZ3MWtjLVVkQlA2dWNoOXJNSlFSeXZmTzJBTm1OLU8wMA?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Petersime",
+      "region": "INTL",
+      "title": "Nippon Chunky commissions Petersime for new hatchery - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2013-05-02T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTG15S0daYXptS19sTjVTSWxSSU5teVVBYlJGa2xRcFJuTzBkVF82R1FOSFBpclZXOWpCNWVaOVp3TGk0MDl6QUQ5QkJUQjFJVkNBaXBJOWQxaDdXOWZIMkFpYTF4cV82NzF3XzBrZlhGM05fbkk4SmdKUUNQX1Z6OUl3NjFxa1ZISXVWU2N0eE5FQWt5QjdhSGhRY3JQRWVXRk5sSXhsVjhBYW9ieThLWGxNbUlEdHNUNmNtVzVRNzVMTGF2bWNkVW9n?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
