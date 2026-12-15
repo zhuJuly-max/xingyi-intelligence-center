@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T10:55:27.749259+00:00",
+  "generated_at": "2026-12-15T16:55:26.681528+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 0,
+  "new_items_count": 1,
   "items": [
     {
       "company": "Vencomatic Group",
@@ -14,6 +14,16 @@
       "source_type": "企业官网客户案例",
       "verification": "Vencomatic官网2026-11-20案例披露：荷兰Geffen种鸡场约27,000只种鸡、分布于4栋鸡舍，并展示Prinzen PSPC 5蛋品包装作业。该集团2026-11-06荷兰语客户故事进一步说明Van Gent巢箱使用超过20年、Prinzen PSPC 5自2005年运行、2010年鸡舍配备Agro Supply Clima Unit。未披露合同金额、设备数量、吞吐量、能耗或产出量化数据；垫料较干/减少补热仅为客户定性反馈。",
       "summary": "可作为种鸡场巢箱耐久性、蛋品包装设备维护及舍内气候系统的竞品案例；不构成新产品发布或新增采购项目。"
+    },
+    {
+      "company": "Vencomatic Group",
+      "region": "INTL",
+      "title": "New North Yorkshire poultry showroom opens for farmers - The Northern Farmer",
+      "publisher": "The Northern Farmer",
+      "published_at": "2026-11-16T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcktDZTU0dHV2LWxMVno2ZnpMX01LZHNyczI5aWYzNnhLVkRLYk1KNE1udVlfbU9xVUNfVTRycThRbkp1MTZndW15NEcxY3BKdlE5M0NKeHpoOS1meFVZcUpGbkZJbE9zZ0lLUTFpT2tCeklBTmFQbXpYWXhldmVtNXpjLU1KTTlyYUJNUDVabEJNMC14dno5b1JOaEVSdXdMbHc?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
     },
     {
       "company": "中裕机电",
