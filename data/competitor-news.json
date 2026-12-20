@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T02:26:16.643304+00:00",
+  "generated_at": "2026-12-20T02:04:37.968264+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 0,
+  "new_items_count": 1,
   "items": [
     {
       "company": "Vencomatic Group",
@@ -1030,6 +1030,16 @@
       "publisher": "The Poultry Site",
       "published_at": "2020-04-09T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ2F6VU15b1Nha2Vibm5KM2NpU21XMm94ZXZvUW9mRVFYYUZyUFJzQUxMejRGdmttXy1ibksyeTdZWjFoN3VmNlU0NmR3MHRJZzE1NWQyVjA5MzJVMGxfdGh6dW5xSWNOeHhta0JOQW1nOFEtRVkxTGpPZlRKZVpmemRtc2x1bHJjelppVlgzZzd5bzdtalpBT1lPSkJMbjYzQTU2LTZubVdUbzQ3RFRhamJjTVNHZlI1N1Z4cTFTdFkxLURFcHdqVVRqVFlQM1k?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Petersime",
+      "region": "INTL",
+      "title": "First Shanthi Feeds-Petersime hatchery project in India - The Poultry Site",
+      "publisher": "The Poultry Site",
+      "published_at": "2020-03-27T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPREh6c0w0dGtLUHRIZ2pfZWtkYUM1YjBkakdNeDI3R1RLLXNVekxfeEl1emdrUnkwNVRFSlByUDZXSGlSR3JFMmxwMmFadjZoTXhrbHNzalpWalhSV3J4aVJwd2xGTktkUWNiWkluUjhiaWtEZnhGT0pXelFPMTVCWFpMZEszbGMyN3VEbDE3NWo3WXNZTXlQSzhGZlQydlIt?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
