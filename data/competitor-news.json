@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-20T02:04:37.968264+00:00",
+  "generated_at": "2026-12-21T02:25:57.871087+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
   "new_items_count": 1,
   "items": [
+    {
+      "company": "Big Dutchman",
+      "region": "INTL",
+      "title": "Russian poultry firm attracted to invest in Kazakhstan - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYlZscmxmVTVjNEp5RWxMaklnRFRnT1JXcVM2ei1mNWJLU0VNNFdDMGdmc2VCN3dTck5KNTZjM3FBMGR3OTdUYlM4enJDY2NWQ0RnaERxTUlzWVdvTkF1SDRvZ0NCdncyWjF5QlFsT1g4emVrdFdQSGtCV0FBTHhFUTBfc3lRTkQ4YUNaTU1rc0Y5TVBXUzI2RkZFYk1fLXVUYWpfc0o4d0FGVWRDcW1TZg?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
     {
       "company": "Vencomatic Group",
       "region": "INTL",
