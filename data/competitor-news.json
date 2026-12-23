@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T04:02:09.193375+00:00",
+  "generated_at": "2026-12-23T03:28:36.970440+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 0,
+  "new_items_count": 1,
   "items": [
     {
       "company": "Big Dutchman",
@@ -1710,6 +1710,16 @@
       "publisher": "WATTPoultry.com",
       "published_at": "2014-01-07T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWmJoSVNkR0pUdkYxajJwR0dqemwzcHZxdzdONHNpcjNjOWU1c01KaHVNd3JLZTdCUmJVZFN6cFVGQU9tcXJwX2lLcDRHZTVLcDVzTTc5QkhjZnZUdjZxQWttNGs5TWt6U1phc2dUQmktcWNHYnNpTnF1dk1zQXFuTF9wdFoxV0pESEZjT0hiaGdvM1YxUXQzN21wRDB6TjJ4VEdhakJPRTd5R1BoZ05YX0l5MWYyRzd5Z3M2TkFmVWVDd0NBNmo3eWdXcw?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "HatchTech",
+      "region": "INTL",
+      "title": "HatchTech Experience Center opens in Netherlands - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2014-01-06T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNODg2WEs2aWpVT1o3eDRlY3Q0dEo4TXZiMW8yT044R1Y2alI2cDFkUDVJWU51SFJKVVo0Q3JsbVJNOU1MaFdFV0VwU3JMb3JtQWtaRkMzNnpQTE16MkRjYWZtWHZsRHhYZ25xQ094X2NmUXMzNkhtNVpRUk5tLTY4SFZldzFOVUQ2NzN6MW0tT294dHVxYUhVY3hPZ05xbmlaWXRyUTgzb1QyOTZx?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
