@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T03:28:36.970440+00:00",
+  "generated_at": "2026-12-24T03:33:59.048302+00:00",
   "collector": "Google News RSS search; media leads require verification",
   "watchlist_count": 32,
-  "new_items_count": 1,
+  "new_items_count": 3,
   "items": [
     {
       "company": "Big Dutchman",
@@ -240,6 +240,16 @@
       "publisher": "Future Market Insights",
       "published_at": "2026-05-06T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObXEtODFPWndGSXVNUlMzOWdaa29LT0hKanpTUHFUU3BJclNjZ2FlX0E0R3ExTjZzZVlmMm4zVHNvbTVpNFB4cEM0MF9qc214b3JsclotNkFoNE5zczlvVUswOXdTYVNBdENqeHBBTFBXTklxZjdudVVkVU1aMG1wckR6RQ?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Big Dutchman",
+      "region": "INTL",
+      "title": "Arkansas has first case of HPAI in commercial poultry of 2026 - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2026-04-13T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM3JrUVNIVUJhVVBxelVfX2s0bmFuTzZELWlNaHJ6QWhxaU1ERml0UllSYUdqQjRFdlc4MWN5VHFqQ0JoTWotNW1qdUkxeEYtbFpxMGlsbGFDb21mZDYya01Lc3ZhWjhObnV0THdjczNJSzc3Tkx2SkxNSU44SlJVVVJ6UFlfcm9OZE5mbEdyb0pOMG0zdjB4TGwwbHRDbnQ2QlpfMWtRYjZiQzQzNHhzWFRDV1diUXNRbzA2M3dQWnZycHl5YmZBVTZaVTFBZlNFT0RxVWVIZjE4dUlxNm5EaUJmWlk?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
@@ -830,6 +840,16 @@
       "publisher": "The Poultry Site",
       "published_at": "2021-06-11T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQktmaXNvSlhRQk1UaEI2MkhLM0hTSzB4YTl2bTNsY3dqellPUVczSXpOcXhvdUdNVVB5c0ZfcGpvMHl0V1J6OFN1Qkx2UFV3Tmo1YzY2cE1Uem9vcGZ5UlpCNHZaSm5yZFJROHdQWl9Ga3ZrLUdmTkswWFh3SUYyTFpQMFdnV3poeThlbWg5b1h5WHdkZzhfb3FzQkVURnlPQmRYV01B?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "HatchTech",
+      "region": "INTL",
+      "title": "AXYZ Group selects HatchTech for new broiler hatchery in Japan - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2021-02-03T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbDZWbzM0aGZMbHYwc1BrUk9FTzhicjV2NklGZU9jdG94YzVQblVGYzlvMHZFRGxLVEl2ZW8yTlFwd2drSUpid002QUUtVGpOV2wtWldPZGZ2aWc4UmFranBja2Q1MTRPRFAtX05zMHhpT2VzWjh0cGIxQVlINlVmMVJMM2o5alVnTFBCT3B4aGhsNUFIS1dJOV9NZmM0cXJWZlVWQ0JyYV9GcWhTeVAyZ0cxRDdnN3dxUmZ3YUZTOUlKd2dhdENkYW5ORk1YazA3SlhUdjZaZw?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
@@ -1800,6 +1820,16 @@
       "publisher": "www.foodagribusiness.world",
       "published_at": "2011-04-05T07:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjVmcmdpUTJlTmxUbHpUS3RVTHcxOXMtdUNVbEVWWEFfZXdzd2ZKenRJMFNpWUg2SzR6VllUOWRoeWtfT21kTjZ4Ry1jRUVHRVVVMmc5ZFNJMzh2dURSc0FJeTdRVjlXTlFRSHhoRG9jOEJRcXQ2VEtvbmQwdnNyb2dnbTdZRmNtbG9LSGExZHdYamRXLU1xOA?oc=5",
+      "source_type": "媒体检索聚合",
+      "verification": "待核实"
+    },
+    {
+      "company": "Chore-Time poultry",
+      "region": "INTL",
+      "title": "Cobb hires Scott Black as broiler specialist for technical service team - WATTPoultry.com",
+      "publisher": "WATTPoultry.com",
+      "published_at": "2011-03-21T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY0pTRVBwVURuV1JUYW8wQXEwVTluQVN4YzVZVG1xMXRNa3R4b0tWd3ZJYURHZXI4bDhWUVc2NXJNWmhjNFh5WGJzUlFZQ1ZNbVh3NUxSV3l3Rk9aYVA4MW1EVGJiNzd0Sk51ZlBxTHhEWk92TkN3eXV4bVM5Rk1VVzJjOFFVTFVfODlwTG1falRvSUw3LUh2czI5MWVMcnZHUDNyTWFxWHZwanlqa2dEMGZVSmc1ajZ5Szlz?oc=5",
       "source_type": "媒体检索聚合",
       "verification": "待核实"
     },
